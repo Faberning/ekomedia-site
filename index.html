@@ -488,7 +488,8 @@ figure.quote{margin:0}
 .sectors h2{margin-bottom:.5em}
 .sector-flow{font:700 clamp(1.6rem,4.2vw,3.5rem)/1.12 var(--display);font-variation-settings:"wdth" 80;letter-spacing:0;margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.1em .5em;max-width:none}
 .sector-flow li{display:flex;align-items:center;gap:.5em;opacity:.72}
-.sector-flow li:has(a){opacity:1}
+.sector-flow li:has(a),.sector-flow li.on{opacity:1}
+.sector-flow li.on span{text-decoration:underline;text-decoration-color:var(--marker);text-decoration-thickness:.09em;text-underline-offset:.14em}
 .sector-flow li::after{content:"/";opacity:.5;font-weight:400}
 .sector-flow li:last-child::after{content:none}
 .sector-flow a{text-decoration-color:var(--marker);text-decoration-thickness:.09em;text-underline-offset:.14em}
@@ -1053,15 +1054,17 @@ main,.foot{position:relative;z-index:1}
     <ul class="sector-flow">
       <li><a href="real-estate.html">Real estate</a></li>
       <li><a href="mortgage-finance.html">Mortgage &amp; finance</a></li>
-      <li>Trades &amp; services</li>
-      <li>Home &amp; property</li>
+      <li class="on"><span>Trades &amp; services</span></li>
+      <li class="on"><span>Home &amp; property</span></li>
       <li>Health &amp; wellness</li>
       <li>Hospitality &amp; food</li>
       <li>Retail &amp; e-commerce</li>
       <li>Legal &amp; accounting</li>
-      <li>Automotive</li>
+      <li><a href="https://lowveldautopanelandpaint.co.za/" rel="noopener" target="_blank">Automotive</a></li>
       <li>Beauty &amp; personal care</li>
       <li>Professional services</li>
+      <li class="on"><span>Manufacturing &amp; industrial</span></li>
+      <li class="on"><span>Software &amp; systems</span></li>
       <li>Education &amp; training</li>
     </ul>
     <p class="lead">If buyers research it before they buy, AI is already shaping the shortlist, whatever the industry. We work with businesses across New Zealand and Australia.</p>
