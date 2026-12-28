@@ -1,0 +1,32 @@
+{
+  "name": "Freddie Berning \u00b7 Eko Media",
+  "short_name": "Freddie",
+  "description": "Freddie Berning's digital business card",
+  "start_url": "/card/?src=app",
+  "scope": "/card/",
+  "id": "/card/",
+  "display": "standalone",
+  "background_color": "#060918",
+  "theme_color": "#060918",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/card/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/card/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/card/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
