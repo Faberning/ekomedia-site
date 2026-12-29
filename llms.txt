@@ -42,6 +42,7 @@ We do not promise a guaranteed #1 mention — no one controls how a model phrase
 - [GEO agency in Tauranga: why “GEO” finds engineers first](https://ekomedia.co.nz/geo-agency-tauranga.html): what we saw searching for a GEO agency in Tauranga, where “GEO” also means geotechnical engineering, and four questions to ask first
 - [Do NZ directory listings still matter for AI search?](https://ekomedia.co.nz/do-nz-directory-listings-matter-ai.html): what we saw when we searched, what listings are good for, and which free listings to start with
 - [AI is saying wrong things about my business: how to correct it](https://ekomedia.co.nz/ai-wrong-about-my-business-nz.html): five steps to write down, trace, fix, report and re-test a wrong AI answer, and what we found searching for help
+- [Setting up AI agents and workflows in NZ: what to ask before you hire](https://ekomedia.co.nz/set-up-ai-agents-workflows-nz.html): agent or workflow, which jobs to automate first, what it connects to, Privacy Act 2020 limits and ten questions to ask before hiring
 - [Videos](https://ekomedia.co.nz/videos.html): short explainers on GEO and AI search
 - [AI business systems](https://ekomedia.co.nz/ai-business-systems.html): AI-assisted dashboards, integrations and process reviews
 
